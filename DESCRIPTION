@@ -1,5 +1,5 @@
 Package: LEImyRfunctions
-Title: My LEI R Functions
+Title: Reusable Functions and ggplot2 Themes (Universiteit Leiden)
 Version: 0.0.3.001
 Authors@R: 
     person(given = "Terence",
@@ -7,7 +7,9 @@ Authors@R:
            role = c("aut", "cre"),
            email = "t.b.merkelbach@bb.leidenuniv.nl",
            comment = c(ORCID = "0000-0002-3038-6659"))
-Description: All the custom r functions I use for my work at Universiteit Leiden and 1 dataset called highlight.
+Description: Utility package containing reusable functions, ggplot2 themes,
+    and datasets for data analysis and reporting workflows. Developed for
+    use within Leiden University projects and research support activities.
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
