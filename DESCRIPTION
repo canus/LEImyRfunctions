@@ -1,6 +1,6 @@
 Package: LEImyRfunctions
 Title: Reusable Functions and ggplot2 Themes (Universiteit Leiden)
-Version: 0.0.3.001
+Version: 0.0.3.010
 Authors@R: 
     person(given = "Terence",
            family = "Merkelbach",
